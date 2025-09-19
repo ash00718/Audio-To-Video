@@ -1,0 +1,7 @@
+# Audio Synced Generator
+
+My Python application for a AudioToVideo generator where it uses audio speech recognition and analyzes what is being said so it can use the text to generate images using Pollinations API text to image.
+
+## Download
+
+Check the Releases section to download the latest version.
